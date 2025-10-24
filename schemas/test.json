@@ -1,0 +1,24 @@
+{
+    "type": "object",
+    "properties": {
+        "purpose": {
+            "type": "string",
+            "enum": [
+                "Food",
+                "Electricity",
+                "Medical",
+                "Starlink",
+                "Charcoal",
+                "Hygiene",
+                "Football"
+            ]
+        },
+        "amount": {
+
+        }
+    },
+    "required": [
+        "purpose"
+    ],
+    "additionalProperties": false
+}
