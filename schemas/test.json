@@ -14,11 +14,25 @@
             ]
         },
         "amount": {
-
+            "type": [
+                "string", 
+                "number"
+            ]
+        },
+        "date": {
+            "type": "string"
+        },
+        "explanation": {
+            "type": "string"
+        },
+        "paid": {
+            "type": "boolean"
         }
     },
     "required": [
-        "purpose"
+        "purpose",
+        "amount",
+        "paid"
     ],
     "additionalProperties": false
 }

@@ -17,7 +17,7 @@ The object is expected to have only 4 properties:
 | Property | Data Type | Allowed Values |
 |:---------|:---------:|:---------------|
 | purpose  | string    | "Food", "Electricity", "Medical", "Starlink", "Charcoal", "Hygiene", "Football"       |
-| amount   | string    | Any string    |
-| date     | string    | Any string    |
+| amount   | string    | Any string or numbers|
+| date     | string    | Any string or numbers|
 | explanation | string | Any string    |
-| paid     | boolean   | true, false   |
+| paid     | boolean   | false, true   |
